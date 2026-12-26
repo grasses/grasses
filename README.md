@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:EAF4FF,100:0A84FF&height=170&section=header&text=Hongwei%20Yao&fontSize=46&fontColor=0A2540&animation=fadeIn&fontAlignY=35&desc=Research%20Fellow%20@%20CityU%20%7C%20AI%20Security%20%7C%20Image%20Forensics&descSize=15&descAlignY=60" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=700&color=0A84FF&center=true&vCenter=true&width=780&lines=Life+is+short%2C+use+Python.;Image+Forensics+%26+Tampering+Localization;DNN+Fingerprinting+%26+Model+Attribution;LLM+Security+%26+Prompt+Watermarking" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=700&color=0A84FF&center=true&vCenter=true&width=780&lines=Life+is+short%2C+use+Python.;DNN+Fingerprinting+%26+Model+Attribution;LLM+Security+%26+Prompt+Watermarking" alt="typing animation" />
 
 <img src="https://komarev.com/ghpvc/?username=grasses&style=flat-square&color=0A84FF&label=PROFILE+VIEWS" />
 <a href="https://hongwei.me"><img src="https://img.shields.io/badge/Homepage-hongwei.me-0A84FF?style=flat-square&logo=safari&logoColor=white" /></a>
@@ -17,7 +17,7 @@
 ### About Me
 
 - Research Fellow @ City University of Hong Kong, based in Hangzhou, China
-- Research: image forensics, DNN model fingerprinting, LLM / prompt security
+- Research: DNN model fingerprinting, LLM / Prompt security
 - Publications at IEEE S&P, IEEE TDSC, ICASSP
 - 23 public repositories, 1.8k stars, 206 followers
 
