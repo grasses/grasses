@@ -41,8 +41,8 @@
 ### Live Stats
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=grasses&show_icons=true&theme=default&hide_border=true&bg_color=FFFFFF&title_color=0A84FF&icon_color=0A84FF&text_color=0A2540&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=grasses&layout=compact&theme=default&hide_border=true&bg_color=FFFFFF&title_color=0A84FF&text_color=0A2540" />
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=grasses&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0A84FF&icon_color=0A84FF&text_color=0A2540" />
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=grasses&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0A84FF&text_color=0A2540" />
 </div>
 
 <div align="center">
@@ -50,11 +50,12 @@
 </div>
 
 <div align="center">
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=grasses&theme=github-light&hide_border=true&area=true&color=0A84FF&line=0A84FF&point=FF6B35" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=grasses&theme=github" />
 </div>
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=grasses&theme=flat&no-frame=true&column=7&margin-w=8" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=grasses&theme=github" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=grasses&theme=github&utcOffset=8" />
 </div>
 
 <div align="center">
